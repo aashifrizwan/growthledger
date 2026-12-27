@@ -44,4 +44,4 @@ python -m unittest discover -s tests -v
 ## Deploy the portfolio demo
 For a static host, publish the repository root index.html. It works without a backend; it is a synthetic snapshot and not a live data feed. For a backend demo, use the Dockerfile or run uvicorn on a Python hosting service on an assigned port. Do not deploy the unauthenticated ledger as a real service. Hosting accounts are not configured in this repository.
 
-See [case study](docs/CASE_STUDY.md), [metric definitions](docs/METRICS.md) and [portfolio copy](docs/PORTFOLIO.md).
+See [case study](docs/CASE_STUDY.md) and [metric definitions](docs/METRICS.md).
