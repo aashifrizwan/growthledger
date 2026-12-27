@@ -15,6 +15,9 @@ uvicorn app:app --host 127.0.0.1 --port 8000
 ```
 Open http://127.0.0.1:8000. The first dashboard request creates the synthetic dataset (may take several seconds). Open /docs for the API contract. Alternatively open **index.html** directly in a browser for the offline version; its data is precomputed and its ledger is local to the page.
 
+## Try the interactive case
+Open **Growth case study** in the dashboard for a fictional digital bank management problem, with five analysis tasks and revealable worked answers. [Full case and solution](docs/GROWTH_CASE.md).
+
 ## Feature map
 - Executive overview: digital acquisition, 30-day active customers, simulated transaction volume, contribution.
 - Growth funnel: signup, simulated KYC completion, funding, first transaction; channel/region filters.
